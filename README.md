@@ -135,8 +135,8 @@ fun_fact: "If you can imagine it, you can program it"
 
 ## <img src="https://media.giphy.com/media/L0Vs5Iu7Gf13aPjPzF/giphy.gif" width="25"> &nbsp;Recent Activity
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#56](https://github.com/JeanCaOLO/sto_tms_olo/pull/56) in [JeanCaOLO/sto_tms_olo](https://github.com/JeanCaOLO/sto_tms_olo)
-2. 💪 Opened PR [#56](https://github.com/JeanCaOLO/sto_tms_olo/pull/56) in [JeanCaOLO/sto_tms_olo](https://github.com/JeanCaOLO/sto_tms_olo)
+1. 🎉 Merged PR [#62](https://github.com/JeanCaOLO/sto_tms_olo/pull/62) in [JeanCaOLO/sto_tms_olo](https://github.com/JeanCaOLO/sto_tms_olo)
+2. 💪 Opened PR [#62](https://github.com/JeanCaOLO/sto_tms_olo/pull/62) in [JeanCaOLO/sto_tms_olo](https://github.com/JeanCaOLO/sto_tms_olo)
 <!--END_SECTION:activity-->
 
 <br>
